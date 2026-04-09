@@ -1,36 +1,28 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AI Diary - 감성 분석 일기장
 
-## Getting Started
+AI를 활용하여 일기의 감성을 분석하고 따뜻한 조언을 해주는 Next.js 기반 웹 애플리케이션입니다.
 
-First, run the development server:
+## 주요 기능
+- **일기 작성**: 자유롭게 그날의 기분과 사건을 기록합니다.
+- **AI 감성 분석**: Google Gemini 3.1 Flash 모델을 연동하여 5가지 감성(기쁨, 슬픔, 분노, 불안, 불쾌)을 분석합니다.
+- **AI 추천 코멘트**: 분석 결과에 따른 맞춤형 성찰 가이드 및 조언을 제공합니다.
+- **프리미엄 디자인**: Inter 폰트와 Tailwind CSS 기반의 세련된 UI/UX.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 기술 스택
+- **Framework**: Next.js 16 (App Router)
+- **AI**: Google Generative AI (@google/generative-ai)
+- **Styling**: Tailwind CSS 4
+- **Language**: TypeScript
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 시작하기
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. 환경 변수 설정: `.env.local` 파일을 생성하고 Gemini API 키를 입력합니다.
+   ```
+   GOOGLE_GENERATIVE_AI_API_KEY=your_api_key_here
+   ```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+2. 의존성 설치 및 실행:
+   ```bash
+   npm install
+   npm run dev
+   ```
